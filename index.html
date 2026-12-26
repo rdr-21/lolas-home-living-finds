@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lola's Home &amp; Living Finds — Sulit Pinoy Home Favorites</title>
+  <meta
+    name="description"
+    content="Curated budget-friendly kitchen, storage, cleaning, and cozy bedroom finds for Pinoy homes. Direct Shopee PH links with no extra cost to you."
+  />
+  <meta property="og:title" content="Lola's Home & Living Finds" />
+  <meta
+    property="og:description"
+    content="Cozy home finds & practical budol tips ni Lola! Shop curated Home & Living picks on Shopee PH."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-mark" aria-hidden="true">LH</div>
+        <div class="hero-badges">
+          <span class="badge badge-sage">Shopee PH Curated</span>
+          <a
+            id="fb-link"
+            class="badge badge-link"
+            href="https://www.facebook.com/profile.php?id=61597962247085"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Follow on Facebook ↗</a>
+        </div>
+      </div>
+
+      <h1 id="store-title">Lola's Home &amp; Living Finds</h1>
+      <p id="store-tagline" class="hero-tagline">
+        Cozy home finds &amp; practical budol tips ni Lola! Sulit kitchen, storage, cleaning, and bedroom favorites for every Pinoy home.
+      </p>
+
+      <div class="hero-meta">
+        <span id="item-count-pill" class="meta-pill">Loading finds...</span>
+        <span class="meta-pill">Small-space &amp; budget picks</span>
+        <span class="meta-pill" id="updated-pill">Updated Dec 2026</span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Filter and search finds">
+      <div class="search-row">
+        <label class="sr-only" for="search-input">Search finds</label>
+        <input
+          id="search-input"
+          class="search-input"
+          type="search"
+          placeholder="Search tumbler, trolley, bedsheet, cleaner..."
+          autocomplete="off"
+        />
+        <label class="sr-only" for="sort-select">Sort finds</label>
+        <select id="sort-select" class="sort-select">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="popular">Most Popular</option>
+        </select>
+      </div>
+
+      <div class="filter-row">
+        <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Categories">
+          <button class="chip active" data-category="all" role="tab" aria-selected="true">All Finds</button>
+          <button class="chip" data-category="kitchen" role="tab" aria-selected="false">Kitchen &amp; Drinkware</button>
+          <button class="chip" data-category="storage" role="tab" aria-selected="false">Storage &amp; Organizers</button>
+          <button class="chip" data-category="cleaning" role="tab" aria-selected="false">Cleaning &amp; Laundry</button>
+          <button class="chip" data-category="cozy" role="tab" aria-selected="false">Cozy Bedroom &amp; Living</button>
+        </div>
+      </div>
+
+      <div class="budget-row" aria-label="Budget filter">
+        <span class="budget-label">Budget:</span>
+        <button class="mini-chip active" data-budget="all">Any price</button>
+        <button class="mini-chip" data-budget="under300">Under ₱300</button>
+        <button class="mini-chip" data-budget="300to700">₱300–₱700</button>
+        <button class="mini-chip" data-budget="over700">₱700+</button>
+      </div>
+    </section>
+
+    <main>
+      <div class="results-bar">
+        <p id="results-summary" class="results-summary">Showing all finds</p>
+        <button id="reset-filters" class="reset-btn" type="button" hidden>Clear filters</button>
+      </div>
+
+      <section id="product-grid" class="product-grid" aria-live="polite"></section>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <h2>Walang tumugma sa search mo</h2>
+        <p>Try a simpler keyword or clear the category and budget filters to see all of Lola's picks.</p>
+        <button id="empty-reset-btn" class="cta-btn" type="button">Show all finds</button>
+      </div>
+    </main>
+
+    <section class="tips-banner" aria-label="Shopping tip from Lola">
+      <div class="tips-icon" aria-hidden="true">💡</div>
+      <div>
+        <h2>Lola's Tip Bago Mag-Checkout</h2>
+        <p>
+          Always double-check the exact size/dimensions, voucher eligibility, and recent buyer photo reviews on Shopee before placing your order. Prices and stock can change anytime.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="disclosure">
+        <strong>Affiliate Disclosure:</strong> Some links on this page are Shopee Affiliate links. If you buy through them, Lola's Home &amp; Living Finds may earn a small commission at <strong>no extra cost to you</strong>. Thank you for supporting the page!
+      </p>
+      <p class="footer-links">
+        <a
+          href="https://www.facebook.com/profile.php?id=61597962247085"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Facebook Page</a>
+        <span aria-hidden="true">·</span>
+        <span>Curated for Pinoy Homes</span>
+        <span aria-hidden="true">·</span>
+        <span id="footer-year">2026</span>
+      </p>
+    </footer>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
